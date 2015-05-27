@@ -1,0 +1,18 @@
+## UI Development Team
+
+Welcome to the Wiki. The UI Development Community consists of UI/front-end focused developers across the organization. This primarily focuses on Javascript and client-side development across products.  The community exists to help mentor our UI developers, coordinate our efforts and goals, and establish standards for design, implementation and testing. 
+
+This wiki serves a number of purposes:
+
+1. A central location for useful team and development resources like our style guides, best practices, training and tools.
+1. A good entry point for new developers on the team to learn the basics and get going.
+1. A place for current developers to review practices and even contribute to the resources provided.
+1. A way to help build a sense of community among our developers, and keep the focus on building quality into the products we implement and maintain.
+
+### Guidelines
+* [[Javascript Style Guide|javascript-style-guide]] - The UI team is focused on Javascript and this is a must read for all developers. This covers ES5 and ES6 guidelines and provides links to jshint config files you can use in your editor.
+* [[Code Review Guide|code-review-guide]] - Our guide to conducting and using effective code/peer review for UI related tickets and work.
+ 
+### Training & Mentoring
+
+### Resources
