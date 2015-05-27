@@ -57,3 +57,23 @@ So, you're going to peer review some commits.  How do you go about doing that? I
 - [x] Are there any changes in existing features or components? Do they revert as expected?
 - [x] Look back at the requirements — are they met in an efficient manner? Would you have architected the changes differently?
 
+## The Details...
+When you (*the developer*) are ready for a Peer Review, be sure and do the following:
+
+- [x] Mark the ticket as 'Resolved', with an appropriate resolution in Jira.
+- [x] Comment on the resolution to the ticket and fully describe the solution and issues at hand so
+  reviewers understand
+- [x] In the comment, put a link to the commit in Beanstalk, this is where the Reviewer will go to
+  review the code and comment on the commit and/or mark it as 'Approved'.
+- [x] Be sure and 're-assign' the ticket to you (*when it moves between columns to Code Review, it gets reassigned 
+  to the default QA user*)
+
+You'll link to the commit detail screen like the one below:
+
+![](https://github.com/datchley/ui-development/blob/master/wiki/images/beanstalk-commit-link.png)
+
+As a reviewer, you'll want to use the above link to review the changes and implementation using the checklists from above.  If you find something, leave a comment directly on the commit page by clicking on the relevant line and adding your comment.
+
+![](https://github.com/datchley/ui-development/blob/master/wiki/images/beanstalk-commit-comment.png)
+
+The developer will get notified via email and the conversation around those comments can take place on the commit directly (*not in Jira*).  Once the comments and discussions have been satisfied, the reviewer should mark the commit as 'Approved' by clicking the button of the same name at the bottom of the commit detail page.
