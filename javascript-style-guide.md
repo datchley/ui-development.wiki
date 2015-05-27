@@ -1,4 +1,3 @@
-
 *A mostly reasonable approach to JavaScript*
 
 [[For the ES5-only guide click here | ES5-Javascript-Style-Guide]].
