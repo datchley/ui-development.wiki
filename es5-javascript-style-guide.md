@@ -1,5 +1,3 @@
-# ES5 JavaScript Style Guide() {
-
 *A mostly reasonable approach to JavaScript*
 
 ## Table of Contents
