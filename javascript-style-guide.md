@@ -1,8 +1,7 @@
-# ES6+5 JavaScript Style Guide() {
 
 *A mostly reasonable approach to JavaScript*
 
-[[For the ES5-only guide click here | es5-javascript-style-guide]].
+[[For the ES5-only guide click here | ES5-Javascript-Style-Guide]].
 
 ## Table of Contents
 
