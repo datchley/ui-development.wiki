@@ -14,5 +14,12 @@ This wiki serves a number of purposes:
 * [[Peer Code Review Guide|Peer-Code-Review-Guide]] - Our guide to conducting and using effective code/peer review for UI related tickets and work.
  
 ### Training & Mentoring
+**TODO** Discuss the following:
+- [x] available training (*both online and self-guided via this repository*)
+- [x] mentoring role for senior developers and pairing with a Junior developer
+- [x] continuing UI Community meetings/workshops which should be scheduled through out the year
 
 ### Resources
+**TODO** Discuss the following:
+- [x] a general resources page to good blogs, books, etc. on Javascript and client-side development
+- [x] specific links and summaries of our development environment and tools (ie. `grunt`, `jasmine`, `requirejs`, etc.)
