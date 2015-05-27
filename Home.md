@@ -10,8 +10,8 @@ This wiki serves a number of purposes:
 1. A way to help build a sense of community among our developers, and keep the focus on building quality into the products we implement and maintain.
 
 ### Guidelines
-* [[Javascript Style Guide|javascript-style-guide]] - The UI team is focused on Javascript and this is a must read for all developers. This covers ES5 and ES6 guidelines and provides links to jshint config files you can use in your editor.
-* [[Code Review Guide|code-review-guide]] - Our guide to conducting and using effective code/peer review for UI related tickets and work.
+* [[Javascript Style Guide|Javascript-Style-Guide]] - The UI team is focused on Javascript and this is a must read for all developers. This covers ES5 and ES6 guidelines and provides links to jshint config files you can use in your editor.
+* [[Peer Code Review Guide|Peer-Code-Review-Guide]] - Our guide to conducting and using effective code/peer review for UI related tickets and work.
  
 ### Training & Mentoring
 
