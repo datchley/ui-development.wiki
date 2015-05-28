@@ -1,4 +1,4 @@
-## UI Development Team
+## UI Development Community
 
 Welcome to the Wiki. The UI Development Community consists of UI/front-end focused developers across the organization. This primarily focuses on Javascript and client-side development across products.  The community exists to help mentor our UI developers, coordinate our efforts and goals, and establish standards for design, implementation and testing. 
 
