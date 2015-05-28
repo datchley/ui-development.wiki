@@ -12,6 +12,7 @@ This wiki serves a number of purposes:
 ### Guidelines
 * [[Javascript Style Guide|Javascript-Style-Guide]] - The UI team is focused on Javascript and this is a must read for all developers. This covers ES5 and ES6 guidelines and provides links to jshint config files you can use in your editor.
 * [[Peer Code Review Guide|Peer-Code-Review-Guide]] - Our guide to conducting and using effective code/peer review for UI related tickets and work.
+* [UX/Style Guide](http://bullhorn.github.io/design/) - UX and Styling guidelines from our Design Team to reference and keep handy during development.
  
 ### Training & Mentoring
 **TODO** Discuss the following:
